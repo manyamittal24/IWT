@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+            animation: move 2s infinite;
+        }
+
+        /* Keyframe Animation */
+        @keyframes move {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(20px);
+            }
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 50px auto;
+            border: 2px solid black;
+            transition: transform 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        /* Image Animation */
+        img {
+            width: 150px;
+            height: 120px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        /* Button Animation */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            transition: background-color 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <div class="card">
+
+        <h2>My Product</h2>
+
+        <img src="headphone.jpg" alt="My Product">
+
+        <p>This is an animated product card.</p>
+
+        <h3>Price: ₹999</h3>
+
+        <button>Buy Now</button>
+
+    </div>
+
+</body>
+</html>
+

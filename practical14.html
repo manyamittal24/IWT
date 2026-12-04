@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .item {
+            width: 200px;
+            background-color: white;
+            border: 2px solid brown;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .item img {
+            width: 150px;
+            height: 120px;
+        }
+
+        button {
+            background-color: brown;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <h2>Pizza</h2>
+            <img src="pizza.jpg" alt="Pizza">
+            <p>Price: ₹199</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Burger</h2>
+            <img src="burger.jpg" alt="Burger">
+            <p>Price: ₹99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Pasta</h2>
+            <img src="pasta.jpg" alt="Pasta">
+            <p>Price: ₹149</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Sandwich</h2>
+            <img src="sandwich.jpg" alt="Sandwich">
+            <p>Price: ₹79</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: black;
+            padding: 2vh;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 2vw;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2vw;
+            padding: 2vw;
+        }
+
+        .news {
+            background-color: white;
+            width: 40%;
+            padding: 2%;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: navy;
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 600px) {
+            .news {
+                width: 90%;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+
+        /* Tablet Screen */
+        @media (min-width: 601px) and (max-width: 900px) {
+            .news {
+                width: 42%;
+            }
+        }
+
+        /* Desktop Screen */
+        @media (min-width: 901px) {
+            .news {
+                width: 40%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Daily News Update</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>New education policies are introduced for students.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>India wins an exciting cricket match.</p>
+        </div>
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>New technologies are changing the world.</p>
+        </div>
+
+        <div class="news">
+            <h2>Entertainment News</h2>
+            <p>Latest movies and entertainment updates.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+

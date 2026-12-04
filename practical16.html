@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        input:focus {
+            background-color: lightblue;
+        }
+
+        /* Before Pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After Pseudo-element */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            color: red;
+            font-size: 25px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 30px;
+            border: 2px solid black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome Students</h1>
+
+    <div class="box">
+
+        <h2>Student Information</h2>
+
+        <p>Welcome to our student webpage.</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Submit</button>
+
+        <br><br>
+
+        <a href="#">Learn More</a>
+
+    </div>
+
+</body>
+</html>
